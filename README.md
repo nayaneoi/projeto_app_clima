@@ -138,49 +138,11 @@ Este projeto está sob licença MIT.
 
 ### Dependências
 
-As seguintes bibliotecas de terceiros são utilizadas:
+- **axios**: MIT
+- **webpack**: MIT  
+- **webpack-cli**: MIT
+- **live-server**: MIT
 
-- **axios** (v^0.21.1): Cliente HTTP para JavaScript - Licença MIT
-  - Usado opcionalmente para requisições HTTP
-  - Repositório: https://github.com/axios/axios
-
-- **webpack** (v^5.0.0): Bundler de módulos JavaScript - Licença MIT
-  - Usado para empacotamento em produção
-  - Repositório: https://github.com/webpack/webpack
-
-- **webpack-cli** (v^4.0.0): Interface de linha de comando do webpack - Licença MIT
-  - Ferramenta de linha de comando para webpack
-  - Repositório: https://github.com/webpack/webpack-cli
-
-- **live-server** (v^1.2.1): Servidor de desenvolvimento local - Licença MIT
-  - Servidor HTTP simples com live-reload
-  - Repositório: https://github.com/tapio/live-server
-
-Todas as dependências são de código aberto e compatíveis com a licença MIT do projeto.
-
-## 🔒 Privacidade
-
-Esta aplicação web respeita a privacidade dos usuários e não coleta dados pessoais de forma inadequada.
-
-### Coleta de Dados
-- **Dados fornecidos pelo usuário**: Apenas o nome da cidade inserido manualmente
-- **Dados automáticos**: Nenhum (não usa geolocalização GPS, cookies de rastreamento, etc.)
-
-### Uso de Dados
-- Os dados são usados exclusivamente para consultar informações meteorológicas
-- Não há armazenamento persistente de dados de localização ou histórico de buscas
-- Todas as comunicações são feitas diretamente com APIs públicas gratuitas
-
-### APIs Utilizadas
-- **Open-Meteo**: Dados meteorológicos e geocoding (gratuito, sem autenticação)
-- **Unsplash**: Imagens de cidades (gratuito, sem autenticação)
-
-### Compromisso com a Privacidade
-- Nenhum dado pessoal é vendido, compartilhado ou usado para fins comerciais
-- A aplicação funciona 100% no navegador, sem backend próprio
-- Recomendamos usar HTTPS para maior segurança
-
-Para dúvidas sobre privacidade, entre em contato com o desenvolvedor.
 
 ## 👨‍💻 Autor
 
